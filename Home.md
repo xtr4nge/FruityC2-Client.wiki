@@ -6,7 +6,7 @@ This is a web client to interact with the FruityC2 API. The client is a single p
 <br><br>
 
 ##Main Menu
-<img src="http://i.imgur.com/yOXVMs6.png" width="400">
+<img src="http://i.imgur.com/yOXVMs6.png" width="350">
 
 The main menu is divided in 5 sections:
 <br>
@@ -23,7 +23,7 @@ The main menu is divided in 5 sections:
 <br><br>
 
 ##Alerts
-<img src="http://i.imgur.com/CapvRB2.png" width="200">
+<img src="http://i.imgur.com/CapvRB2.png" width="180">
 
 These shows the alerts for the number of targets/agents, chat messages and web logs.
 <br><br>
