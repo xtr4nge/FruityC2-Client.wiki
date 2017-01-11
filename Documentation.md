@@ -5,6 +5,7 @@ This is a web client to interact with the FruityC2 API. The client is a single p
 ##Main Menu
 The main menu is divided in 5 sections:
 <br>
+
 **View**: Switches between the “List View” and the “Nodes View” (not fully implemented) to interact with the targets/agents.
 <br>
 **Data**: These 4 options will display the captured Credentials, Downloaded Files, Keystrokes (will be implemented soon) and Screenshots taken from targets/agents.
