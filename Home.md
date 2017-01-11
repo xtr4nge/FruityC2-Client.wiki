@@ -74,8 +74,8 @@ From this section you can create and remove listeners that will be used by the a
 <img src="http://i.imgur.com/XwZhRyP.png" w-idth="700">
 <br>
 
-Payloads (Code): These are not physical files. The code for this block can be created using the Code Generator from the main menu (gears icon). To create a new item use the + icon from “+ Payloads (Code)”
-Payloads (File): These are physical files that can be uploaded using the + icon from “+ Payloads (File)”
+**Payloads (Code)**: These are not physical files. The code for this block can be created using the Code Generator from the main menu (gears icon). To create a new item use the + icon from “+ Payloads (Code)”
+**Payloads (File)**: These are physical files that can be uploaded using the + icon from “+ Payloads (File)”
 <br><br>
 
 ##Section Delivery
