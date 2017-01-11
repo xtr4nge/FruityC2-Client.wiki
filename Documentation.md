@@ -18,7 +18,7 @@ The main menu is divided in 5 sections:
 
 ##Alerts
 These shows the alerts for the number of targets/agents, chat messages and web logs.
-<br><br>
+<br>
 
 ##Targets/Agents
 **OS**: Operation System type and version.
