@@ -48,12 +48,14 @@ These shows the alerts for the number of targets/agents, chat messages and web l
 From this section you can interact with the target/agent selected. There are different commands that can b executed and these can be listed clicking on the “question mark” icon. After executing a command, the results will be displayed on the log window (below the command input). 
 For the moment, it is only possible to execute commands on the selected target/agent. After switching the target/agent the log of it will be loaded on the log window.
 <br>
+
 <img src="http://i.imgur.com/OxFswd1.png" w-idth="700">
 <br><br>
 
 ##Section Listener
 From this section you can create and remove listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”. For the moment, there are 3 Listeners (hardcoded) running on ports 80, 443 (HTTPS), 50000 (HTTPS).
 <br>
+
 <img src="http://i.imgur.com/nt1EDIC.png" w-idth="700">
 <br><br>
 
