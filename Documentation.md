@@ -22,15 +22,15 @@ These shows the alerts for the number of targets/agents, chat messages and web l
 
 ##Targets/Agents
 **OS**: Operation System type and version.
-
+<br>
 **External**: External IP (will be implemented soon).
-
+<br>
 **Internal**: Internal IP
-
+<br>
 **User**: Current username
-
+<br>
 **Computer**: Computer name
-
+<br>
 **Last**: Seconds/Minutes passed after the last beacon was received from the target/agent.
 <br><br>
 
@@ -41,15 +41,16 @@ For the moment, it is only possible to execute commands on the selected target/a
 
 ##Section Listener
 From this section you can create and remove listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”. For the moment, there are 3 Listeners (hardcoded) running on ports 80, 443 (HTTPS), 50000 (HTTPS).
+<br><br>
 
 **Status**: Option to enable/disable the listener (will be implemented soon)
-
+<br>
 **Port**: Port being used by the listener (will be implemented soon)
-
+<br>
 **Name**: Listener name
-
+<br>
 **SSL**: Shows if SSL is set for this listener (will be implemented soon) 
-
+<br>
 **Host**: IP being used by the listener
 <br><br>
 
