@@ -61,15 +61,16 @@ Payloads (File): These are physical files that can be uploaded using the + icon 
 
 ##Section Delivery
 From this section you can create the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download from Type.
+<br>
 
 **Name**: Descriptive name for the web delivery path.
-
+<br>
 **Path**: Path to get the payload/file. The path needs to start with “/”
-
+<br>
 **Type**: The type allows delivering a payload/file as a file (Download) or Text (String)
-
+<br>
 **File Name**: This is the name of the file that will be downloaded if type is “Download”.
-
+<br>
 **Payload ID**: This is the ID of the payload that will be delivered.
 <br><br>
 
