@@ -29,6 +29,8 @@ These shows the alerts for the number of targets/agents, chat messages and web l
 <br><br>
 
 ##Targets/Agents
+<img src="http://i.imgur.com/FaBsVDq.png" width="760">
+
 **OS**: Operation System type and version.
 <br>
 **External**: External IP (will be implemented soon).
