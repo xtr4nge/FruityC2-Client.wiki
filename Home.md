@@ -81,6 +81,7 @@ From this section you can create and remove listeners that will be used by the a
 ##Section Delivery
 From this section you can create the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download from Type.
 <br>
+
 <img src="http://i.imgur.com/yzV0zNm.png" w-idth="700">
 <br><br>
 
