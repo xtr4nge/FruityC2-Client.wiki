@@ -139,3 +139,38 @@ This section will be implemented soon.
 ##Screenshots
 The screenshots taken from the target/agent system can be displayed from the “Data Section” on the main menu (Screenshots).
 <br><br>
+
+##Web Alerts
+The web alerts informs the events occurring on the listeners, allowed or denied sources, interaction with default pages, unauthorized access attempts and more. This information is very useful to identify if we are having problems with the targets/agents or to identify if the blue-team is trying to obtain some information. For all requests that are not allowed, the response from the server will be “Page Not Found” (404), of course the default error page can be changed.
+<br>
+
+<img src="http://i.imgur.com/CBoFoBb.png" w-idth="700">
+<br><br>
+
+##Team Chat
+There is an inbuilt chat that can be accessed clicking the chat icon from the alerts section. The conversation on the chat is shared between all team members.
+<br>
+
+<img src="http://i.imgur.com/QbtkZA0.png" w-idth="700">
+<br><br>
+
+##Code Generator
+The code generator returns the Stager in different formats. For the moment, we can get powershell, powershell-command, HTA, VBA and SCT. 
+<br>
+
+<img src="http://i.imgur.com/somIIve.png" w-idth="700">
+<br><br>
+
+##Connection and Login
+<br>
+
+<img src="http://i.imgur.com/WVXn9cM.png" w-idth="700">
+<br><br>
+ 
+##Profiles
+The profiles are used to redefine indicators and values between the target/agent and the server. The profiles on FruityC2 are based on the Malleable C2 profiles (https://github.com/rsmudge/Malleable-C2-Profiles) from Cobalt Strike.  The profiles for FruityC2 are in JSON format, but the structure is the same as for Cobalt Strike so will be easier to convert one to another.
+Profiles are not fully implemented yet. The values being used at the moment are sleeptime, jitter, useragent, uri and server headers.
+<br>
+
+<img src="http://i.imgur.com/tzXpA3U.png" w-idth="700">
+<br><br>
