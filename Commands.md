@@ -18,3 +18,11 @@ There is a small list of demo commands that can be used to test FruityC2 and the
 
 <img src="http://i.imgur.com/rLOpheb.png" width="500">
 <br><br>
+
+
+| Command       | Description           |
+| ------------- |:-------------:|
+| cd            | Change directory      |
+| checkin       | Call home             |
+| download      | Download a file       |
+
