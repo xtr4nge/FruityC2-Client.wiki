@@ -44,7 +44,7 @@ These shows the alerts for the number of targets/agents, chat messages and web l
 **Last**: Seconds/Minutes passed after the last beacon was received from the target/agent.
 <br><br>
 
-##Section Interact
+##Interact
 From this section you can interact with the target/agent selected. There are different commands that can b executed and these can be listed clicking on the “question mark” icon. After executing a command, the results will be displayed on the log window (below the command input). 
 For the moment, it is only possible to execute commands on the selected target/agent. After switching the target/agent the log of it will be loaded on the log window.
 <br>
@@ -52,7 +52,7 @@ For the moment, it is only possible to execute commands on the selected target/a
 <img src="http://i.imgur.com/OxFswd1.png" w-idth="700">
 <br><br>
 
-##Section Listener
+##Listener
 From this section you can create and remove listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”. For the moment, there are 3 Listeners (hardcoded) running on ports 80, 443 (HTTPS), 50000 (HTTPS).
 <br>
 
@@ -70,7 +70,7 @@ From this section you can create and remove listeners that will be used by the a
 **Host**: IP being used by the listener
 <br><br>
 
-##Section Payload
+##Payload
 <img src="http://i.imgur.com/XwZhRyP.png" w-idth="700">
 <br>
 
@@ -78,7 +78,7 @@ From this section you can create and remove listeners that will be used by the a
 **Payloads (File)**: These are physical files that can be uploaded using the + icon from “+ Payloads (File)”
 <br><br>
 
-##Section Delivery
+##Delivery
 From this section you can create the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download from Type.
 <br>
 
@@ -96,7 +96,7 @@ From this section you can create the paths to deliver payloads (code or files). 
 **Payload ID**: This is the ID of the payload that will be delivered.
 <br><br>
 
-##Section Config
+##Config
 This section will be implemented soon. For the moment, it is only possible to use FruityC2-client from the same host where FruityC2 is running. The IP 127.0.0.1 is the only IP allowed by FruityC2 to interact with the API except for the paths assigned to the Stager/Agents.
 <br><br>
 
@@ -133,7 +133,7 @@ The download files (from target/agent) can be displayed from the “Data Section
 <br><br>
 
 ##Keylogger
-This section will be implemented soon.
+This functionality will be implemented soon.
 <br><br>
 
 ##Screenshots
