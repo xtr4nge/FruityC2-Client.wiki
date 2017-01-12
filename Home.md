@@ -151,14 +151,14 @@ The web alerts informs the events occurring on the listeners, allowed or denied 
 There is an inbuilt chat that can be accessed clicking the chat icon from the alerts section. The conversation on the chat is shared between all team members.
 <br>
 
-<img src="http://i.imgur.com/QbtkZA0.png" w-idth="700">
+<img src="http://i.imgur.com/QbtkZA0.png" width="500">
 <br><br>
 
 ##Code Generator
 The code generator returns the Stager in different formats. For the moment, we can get powershell, powershell-command, HTA, VBA and SCT. 
 <br>
 
-<img src="http://i.imgur.com/somIIve.png" w-idth="700">
+<img src="http://i.imgur.com/somIIve.png" width="500">
 <br><br>
 
 ##Connection and Login
