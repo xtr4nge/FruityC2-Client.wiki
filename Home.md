@@ -163,9 +163,7 @@ The code generator returns the Stager in different formats. For the moment, we c
 
 ##Connection and Login
 <br>
-<div style="border-width:2px; border-style:dashed;">
-<img src="http://i.imgur.com/WVXn9cM.png" width="500" style="border-width:2px; border-style:dashed;">
-</div>
+<img src="http://i.imgur.com/WVXn9cM.png" width="500" border="1">
 <br><br>
  
 ##Profiles
