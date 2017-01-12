@@ -23,6 +23,12 @@ There is a small list of demo commands that can be used to test FruityC2 and the
 | Command       | Description           |
 | ------------- |:-------------:|
 | cd            | Change directory      |
-| checkin       | Call home             |
+| checkin       | Call home |
 | download      | Download a file       |
-
+| exit          | Terminate the beacon session |
+|       |        |
+|       |        |
+|       |        |
+|       |        |
+|       |        |
+|       |        |
