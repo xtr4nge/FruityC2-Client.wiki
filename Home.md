@@ -102,18 +102,30 @@ This section will be implemented soon. For the moment, it is only possible to us
 
 ##Commands
 These are some of the commands that can be executed to interact with the targets/agents. More commands will be implemented soon. You can access this list clicking on the “question mark (?)” icon on the commands menu.
+<br>
+
+<img src="http://i.imgur.com/U8V9YyK.png" w-idth="700">
 <br><br>
 
 ##Modules
 Apart from the standard commands that can be executed to interact with the targets/agents, it is possible to load modules. The list of modules can be extended adding the scripts into the “modules” folder in FruityC2. It is possible to use the scripts (modules) from Empire, PowerSploit, PowerShell-AD-Recon, Nishang, etc. You can access this list clicking the “Site Map” icon on the commands menu.
+<br>
+
+<img src="http://i.imgur.com/PsrHNM7.png" w-idth="700">
 <br><br>
 
 ##Demo Commands
 There is a small list of demo commands that can be used to test FruityC2 and the client. This list can be accessed clicking on the “Play” icon on the commands menu. To execute the command, you just need to click on the command from the list.
+<br>
+
+<img src="http://i.imgur.com/rLOpheb.png" w-idth="700">
 <br><br>
 
 ##Credentials
 The captured credentials can be displayed from the “Data Section” on the main menu (Credentials). To obtain credentials/hashes from the target/agent, it is required to get elevated privileges first. Then you can use the commands “hashdump” and/or “mimikatz”. 
+<br>
+
+<img src="http://i.imgur.com/FVLQKfK.png" w-idth="700">
 <br><br>
 
 ##Downloads
