@@ -2,7 +2,19 @@
 These are some of the commands that can be executed to interact with the targets/agents. More commands will be implemented soon. You can access this list clicking on the “question mark (?)” icon on the commands menu.
 <br>
 
-<img src="http://i.imgur.com/U8V9YyK.png" width="500">
+| Command       | Description           |
+| ------------- | ------------- |
+| cd            | Change directory      |
+| checkin       | Call home |
+| download      | Download a file       |
+| exit          | Terminate the beacon session |
+| hashdump      | Dump password hashes        |
+| help          | Help menu        |
+| keylogger     | Inject a keystroke logger into a process        |
+| kill          | Kill a process        |
+| ls      | List files        |
+| mimikatz      | Runs a mimikatz command        |
+
 <br><br>
 
 ##Modules
@@ -18,17 +30,3 @@ There is a small list of demo commands that can be used to test FruityC2 and the
 
 <img src="http://i.imgur.com/rLOpheb.png" width="500">
 <br><br>
-
-
-| Command       | Description           |
-| ------------- | ------------- |
-| cd            | Change directory      |
-| checkin       | Call home |
-| download      | Download a file       |
-| exit          | Terminate the beacon session |
-| hashdump      | Dump password hashes        |
-| help          | Help menu        |
-| keylogger     | Inject a keystroke logger into a process        |
-| kill          | Kill a process        |
-| ls      | List files        |
-| mimikatz      | Runs a mimikatz command        |
