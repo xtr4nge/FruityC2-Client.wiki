@@ -21,14 +21,14 @@ There is a small list of demo commands that can be used to test FruityC2 and the
 
 
 | Command       | Description           |
-| ------------- |:-------------:|
+| ------------- | ------------- |
 | cd            | Change directory      |
 | checkin       | Call home |
 | download      | Download a file       |
 | exit          | Terminate the beacon session |
-|       |        |
-|       |        |
-|       |        |
-|       |        |
-|       |        |
-|       |        |
+| hashdump      | Dump password hashes        |
+| help          | Help menu        |
+| keylogger     | Inject a keystroke logger into a process        |
+| kill          | Kill a process        |
+| ls      | List files        |
+| mimikatz      | Runs a mimikatz command        |
