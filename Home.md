@@ -122,10 +122,7 @@ There is a small list of demo commands that can be used to test FruityC2 and the
 <br><br>
 
 ##Credentials
-The captured credentials can be displayed from the “Data Section” on the main menu (Credentials). To obtain credentials/hashes from the target/agent, it is required to get elevated privileges first. Then you can use the commands “hashdump” and/or “mimikatz”. 
-<br>
-
-<img src="http://i.imgur.com/FVLQKfK.png" w-idth="700">
+The captured credentials can be displayed from the “Data Section” on the main menu (Credentials). To obtain credentials/hashes from the target/agent, it is required to get elevated privileges first. Then you can use the commands “hashdump” and/or “mimikatz”.
 <br><br>
 
 ##Downloads
