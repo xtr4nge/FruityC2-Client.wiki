@@ -25,7 +25,7 @@ The main menu is divided in 5 sections:
 ##Alerts
 <img src="http://i.imgur.com/CapvRB2.png" width="180">
 
-These shows the alerts for the number of targets/agents, chat messages and web logs.
+These options shows the alerts for the number of targets/agents, chat messages and web logs.
 <br><br>
 
 ##Targets/Agents
@@ -45,7 +45,7 @@ These shows the alerts for the number of targets/agents, chat messages and web l
 <br><br>
 
 ##Interact
-From this section you can interact with the target/agent selected. There are different commands that can b executed and these can be listed clicking on the “question mark” icon. After executing a command, the results will be displayed on the log window (below the command input). 
+From this section you can interact with the target/agent selected. There are different commands that can be executed and these can be listed clicking on the “question mark” icon. After executing a command, the results will be displayed on the log window (below the command input). 
 For the moment, it is only possible to execute commands on the selected target/agent. After switching the target/agent the log of it will be loaded on the log window.
 <br>
 
@@ -53,15 +53,15 @@ For the moment, it is only possible to execute commands on the selected target/a
 <br><br>
 
 ##Listener
-From this section you can create and remove listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”. For the moment, there are 3 Listeners (hardcoded) running on ports 80, 443 (HTTPS), 50000 (HTTPS).
+From this section you can create, remove and modify listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”.
 <br>
 
 <img src="http://i.imgur.com/nt1EDIC.png" w-idth="700">
 <br><br>
 
-**Status**: Option to enable/disable the listener (will be implemented soon)
+**Status**: Option to enable/disable the listener
 <br>
-**Port**: Port being used by the listener (will be implemented soon)
+**Port**: Port being used by the listener
 <br>
 **Name**: Listener name
 <br>
@@ -79,7 +79,7 @@ From this section you can create and remove listeners that will be used by the a
 <br><br>
 
 ##Delivery
-From this section you can create the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download from Type.
+From this section you can create, remove and modify the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download on Type.
 <br>
 
 <img src="http://i.imgur.com/yzV0zNm.png" w-idth="700">
@@ -97,7 +97,7 @@ From this section you can create the paths to deliver payloads (code or files). 
 <br><br>
 
 ##Config
-This section will be implemented soon. For the moment, it is only possible to use FruityC2-client from the same host where FruityC2 is running. The IP 127.0.0.1 is the only IP allowed by FruityC2 to interact with the API except for the paths assigned to the Stager/Agents.
+This section will be implemented soon.
 <br><br>
 
 ##Commands
@@ -126,7 +126,7 @@ The captured credentials can be displayed from the “Data Section” on the mai
 <br><br>
 
 ##Downloads
-The download files (from target/agent) can be displayed from the “Data Section” on the main menu (Downloads).
+The downloaded files (from target/agent) can be displayed from the “Data Section” on the main menu (Downloads).
 <br><br>
 
 ##Keylogger
