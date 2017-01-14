@@ -3,7 +3,7 @@ The captured credentials can be displayed from the “Data Section” on the mai
 <br><br>
 
 ##Downloads
-The download files (from target/agent) can be displayed from the “Data Section” on the main menu (Downloads).
+The downloaded files (from target/agent) can be displayed from the “Data Section” on the main menu (Downloads).
 <br><br>
 
 ##Keylogger
