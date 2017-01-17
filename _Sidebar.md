@@ -16,5 +16,4 @@
 [Profiles](https://github.com/xtr4nge/FruityC2-Client/wiki/Profiles)
 
 ## Tutorials
-<br>
 [FruityC2 101](https://github.com/xtr4nge/FruityC2-Client/wiki/FruityC2-101)
