@@ -64,7 +64,7 @@ To test the generated code, open cmd on a Windows machine, paste the code and pr
 <img src="http://i.imgur.com/Y0ud6RP.png" w-idth="700">
 <br><br>
 
-In FruityC2-Client you will see a machine popping up in the targets/agents list, and now you can interact with it. Click the machine on the list and run any command, for example “shell ipconfig”.
+In FruityC2-Client you will see a machine in the targets/agents list, and now you can interact with it. Click the machine on the list and run any command, for example “shell ipconfig”.
 <br>
 
 <img src="http://i.imgur.com/H7o0fkc.png" w-idth="700">
