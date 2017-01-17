@@ -39,17 +39,26 @@ After creating the listener, you will see that the status is “disabled”.
 
 To start the listener just click on “disabled” and the status will change to “enabled”. Now the listener is up and running, ready to be used.
 <br>
-<img src="http://i.imgur.com/aLRDTHH.png" w-idth="700">
+
+<img src="http://i.imgur.com/VQPTDSE.png" w-idth="700">
 <br><br>
 
 On this initial tutorial, I will show you how to do a quick test to verify if everything is working as expected. We are going to create a single line powershell encoded command that we can run manually on a Windows machine.
 
 Open the code generator from the main menu (gears icon), select the created listener (in this case “B-HTTP”), for Type select “powershell-command” and hit submit. Copy the code from the payload box.
+<br>
 
- 
+<img src="http://i.imgur.com/7XfaceJ.png" w-idth="700">
+<br><br>
 
 To test the generated code, open cmd on a Windows machine, paste the code and press enter.
- 
+<br>
+
+<img src="http://i.imgur.com/Y0ud6RP.png" w-idth="700">
+<br><br>
 
 In FruityC2-Client you will see a machine popping up in the targets/agents list, and now you can interact with it. Click the machine on the list and run any command, for example “shell ipconfig”.
+<br>
 
+<img src="http://i.imgur.com/H7o0fkc.png" w-idth="700">
+<br><br>
