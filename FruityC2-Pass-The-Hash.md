@@ -40,7 +40,7 @@ Command: `mimikatz sekurlsa::pth /user:USER /domain:DOMAIN /ntlm:HASH`
 <img src="http://i.imgur.com/gxFuGZN.png" w-idth="700">
 <br><br>
 
-After the command is executed, we get the PID of the created process, for this example, the PID is 5520.
+After the command is executed, we get the PID of the created process as THEXCOMPANY\Administrator, for this example, the PID is 5520.
 <br>
 
 <img src="http://i.imgur.com/pyLjIzB.png" w-idth="700">
