@@ -54,9 +54,9 @@ Command: `steal_token 5520`
 <img src="http://i.imgur.com/dkvNJsg.png" w-idth="700">
 <br><br>
 
-So lets try again to list the files in \\DC\C$ …
+So lets try again listing the files in \\DC\C$ …
 <br>
-Success! We can now interact with the DC server as Domain Admin (Administrator user).
+Success! We can now interact with the DC server as Domain Admin (THEXCOMPANY\Administrator user).
 
 Command: `ls \\DC\C$`
 <br>
