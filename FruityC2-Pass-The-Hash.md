@@ -8,7 +8,7 @@ Command: `shell ping dc`
 <img src="http://i.imgur.com/PpSh8tB.png" w-idth="700">
 <br><br>
 
-I tried to list the files on \\DC\C$, but this user is just a Local admin for WSTATION-A, and does not have any privileges on the network, so, It cannot list the files on \\DC\C$
+I tried to list the files on **\\\\DC\C$**, but this user is just a Local admin for WSTATION-A, and does not have any privileges on the network, so, It cannot list the files on **\\\\DC\C$**
 
 Command: `ls \\DC\C$`
 <br>
@@ -16,7 +16,7 @@ Command: `ls \\DC\C$`
 <img src="http://i.imgur.com/YPVG66R.png" w-idth="700">
 <br><br>
 
-But, john is a Local admin on WSTATION-A, so we can execute Mimikatz to dump credentials and hashes, to then, see if there is any credentials that we can use on the network. You can see in the image that Mimikatz was successfully executed.
+But, john is a Local admin on WSTATION-A, so we can execute **Mimikatz** to dump credentials and hashes, to then, see if there is any credentials that we can use on the network. You can see in the image that Mimikatz was successfully executed.
 
 Command: `mimikatz`
 <br>
@@ -32,7 +32,7 @@ We can see in the list that we have the password/hash for a user called Administ
 <img src="http://i.imgur.com/F7tBT4F.png" w-idth="700">
 <br><br>
 
-If you click on the hash (Credentials/Password window), FruityC2 will populate “Command >_” input with all the values required to execute PTH using Mimikatz.
+If you click on the hash (Credentials/Password window), FruityC2 will populate “**Command >_**” input with all the values required to execute PTH using Mimikatz.
 
 Command: `mimikatz sekurlsa::pth /user:USER /domain:DOMAIN /ntlm:HASH`
 <br>
@@ -40,13 +40,13 @@ Command: `mimikatz sekurlsa::pth /user:USER /domain:DOMAIN /ntlm:HASH`
 <img src="http://i.imgur.com/gxFuGZN.png" w-idth="700">
 <br><br>
 
-After the command is executed, we get the PID of the created process as THEXCOMPANY\Administrator, for this example, the PID is 5520.
+After the command is executed, we get the **PID** of the created process as THEXCOMPANY\Administrator, for this example, the PID is 5520.
 <br>
 
 <img src="http://i.imgur.com/pyLjIzB.png" w-idth="700">
 <br><br>
 
-Using steal_token and the PID obtained from the previous command, we can impersonate the user Administrator.
+Using `steal_token` and the PID obtained from the previous command, we can impersonate the user Administrator.
 
 Command: `steal_token 5520`
 <br>
@@ -54,7 +54,7 @@ Command: `steal_token 5520`
 <img src="http://i.imgur.com/dkvNJsg.png" w-idth="700">
 <br><br>
 
-So lets try again listing the files in \\DC\C$ …
+So lets try again listing the files in \\\\DC\C$ …
 <br>
 Success! We can now interact with the DC server as Domain Admin (THEXCOMPANY\Administrator user).
 
@@ -64,7 +64,7 @@ Command: `ls \\DC\C$`
 <img src="http://i.imgur.com/fo3xBwy.png" w-idth="700">
 <br><br>
 
-We can use revtoself command to reverse token privileges to the original state (user john).
+We can use `revtoself` command to reverse token privileges to the original state (user john).
 
 Command: `revtoself`
 <br>
