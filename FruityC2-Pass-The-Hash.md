@@ -24,7 +24,7 @@ Command: `mimikatz`
 <img src="http://i.imgur.com/kXWKH30.png" w-idth="700">
 <br><br>
 
-After dumping the credentials with Mimikatz and/or hashdump (you needs elevated privileges to run these commands), the credentials will be stored in FruityC2, so if you open Credentials from the main menu, you will see all of them.
+After dumping the credentials with Mimikatz and/or hashdump (you needs elevated privileges to run these commands), the credentials will be stored in FruityC2. If you open Credentials from the main menu, you will see all of them.
 
 We can see in the list that we have the password/hash for a user called Administrator, for the domain THEXCOMPANY (the domain on the Lab network), yes ok, we also have the password (x.123456), but for this example we will use the hash.
 <br>
