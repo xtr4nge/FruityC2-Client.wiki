@@ -64,7 +64,7 @@ Command: `ls \\DC\C$`
 
 **Success!** We can now interact with the DC server as Domain Admin (THEXCOMPANY\Administrator user).
 
-We can use `revtoself` command to reverse token privileges to the original state (user john).
+Use `revtoself` command to reverse token privileges to the original state (user john).
 
 Command: `revtoself`
 <br>
