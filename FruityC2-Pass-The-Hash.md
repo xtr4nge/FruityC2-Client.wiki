@@ -60,7 +60,7 @@ Command: `ls \\DC\C$`
 <br>
 
 <img src="http://i.imgur.com/fo3xBwy.png" w-idth="700">
-<br><br>
+<br>
 
 **Success!** We can now interact with the DC server as Domain Admin (THEXCOMPANY\Administrator user).
 
