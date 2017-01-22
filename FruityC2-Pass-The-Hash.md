@@ -16,7 +16,7 @@ Command: `ls \\DC\C$`
 <img src="http://i.imgur.com/YPVG66R.png" w-idth="700">
 <br><br>
 
-But because john is a Local admin on WSTATION-A, We can execute Mimikatz to dump credentials and hashes, to then, see if there is any credentials that we can use on the network. You can see in the image that Mimikatz was successfully executed.
+But, john is a Local admin on WSTATION-A, so we can execute Mimikatz to dump credentials and hashes, to then, see if there is any credentials that we can use on the network. You can see in the image that Mimikatz was successfully executed.
 
 Command: `mimikatz`
 <br>
