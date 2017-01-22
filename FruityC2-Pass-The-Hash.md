@@ -8,7 +8,7 @@ Command: `shell ping dc`
 <img src="http://i.imgur.com/PpSh8tB.png" w-idth="700">
 <br><br>
 
-I tried to list the files on **\\\\DC\C$**, but this user is just a Local admin for WSTATION-A, and does not have any privileges on the network, so, It cannot list the files on **\\\\DC\C$**
+I tried to list the files on **\\\\DC\C$**, but this user is just a Local admin for WSTATION-A, and does not have any privileges on the network, so, It cannot list the files.
 
 Command: `ls \\DC\C$`
 <br>
