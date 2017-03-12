@@ -2,6 +2,17 @@ FruityC2 Proxy can be used to route all the compromised machines (agents) to one
 
 <img src="http://i.imgur.com/F1FwBoB.png" w-idth="760">
 
+Commands:
+<br>
+`proxy_link`: Get all linked proxy<->agent (param: proxy port)
+<br>
+`proxy_kill`: Kill (stop) proxy (param: proxy port)
+<br>
+`proxy_reset`: Reset all agents linked with proxy (param: proxy port)
+<br>
+`push_agent`: Push agent-code into proxy (param: proxy port)
+<br><br>
+
 On “Generate Code” we have 3 sections now: **Stager**, **Proxy**, **Encoder**. 
 Let compromise the machine that we are going to use as exit node.
 In this example, I will use powershell-command.
