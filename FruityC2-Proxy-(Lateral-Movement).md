@@ -2,7 +2,7 @@ FruityC2 Proxy (Lateral Movement)
 
 FruityC2 Proxy can be used to route all the compromised machines (agents) to one single exit node. This allows us to reduce the number of nodes connected directly with the C2 server, and generates less noise on the ingress/egress point.
 
-<img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
+<img src="http://i.imgur.com/F1FwBoB.png" w-idth="760">
 
 On “Generate Code” we have 3 sections now: Stager, Proxy, Encoder. 
 Let compromise the machine that we are going to use as exit node.
