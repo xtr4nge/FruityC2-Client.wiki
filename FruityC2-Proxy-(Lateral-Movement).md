@@ -2,7 +2,7 @@ FruityC2 Proxy can be used to route all the compromised machines (agents) to one
 
 <img src="http://i.imgur.com/F1FwBoB.png" w-idth="760">
 
-On “Generate Code” we have 3 sections now: Stager, Proxy, Encoder. 
+On “Generate Code” we have 3 sections now: **Stager**, **Proxy**, **Encoder**. 
 Let compromise the machine that we are going to use as exit node.
 In this example, I will use powershell-command.
 
