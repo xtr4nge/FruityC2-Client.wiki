@@ -21,3 +21,5 @@
 [FruityC2 Web Delivery (HTA)](https://github.com/xtr4nge/FruityC2-Client/wiki/FruityC2-Web-Delivery-(HTA))
 <br>
 [FruityC2 Pass-The-Hash](https://github.com/xtr4nge/FruityC2-Client/wiki/FruityC2-Pass-The-Hash)
+<br>
+[FruityC2 Proxy (Lateral Movement)](https://github.com/xtr4nge/FruityC2-Client/wiki/FruityC2-Proxy-(Lateral-Movement))
