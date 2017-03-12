@@ -17,7 +17,7 @@ Ok, we have an agent connected to FruityC2. This machine is going to be the only
 <img src="http://i.imgur.com/DWQrT69.png" w-idth="760">
 
 To route other machines through the exit node, we need to deploy FruityC2 Proxy. We can generate the code on section Proxy (Generate Code).
-It is required to specify the port and the type. In this example I’m using port 8080.
+It is required to specify the port and the type. In this example I’m using port **8080**.
 
 <img src="http://i.imgur.com/nQUq4Lb.png" w-idth="760">
 
