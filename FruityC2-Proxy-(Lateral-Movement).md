@@ -11,10 +11,10 @@ Commands:
 `proxy_reset`: Reset all agents linked with proxy (param: proxy port)
 <br>
 `push_agent`: Push agent-code into proxy (param: proxy port)
-<br><br>
+<br>
 
 At the moment, all paths are fixed but in future releases, the paths could be changed using a profile same as with agents.
-
+<br><br>
 
 On “Generate Code” we have 3 sections now: **Stager**, **Proxy**, **Encoder**. 
 Let compromise the machine that we are going to use as exit node.
