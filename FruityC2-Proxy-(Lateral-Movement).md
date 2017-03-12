@@ -8,20 +8,20 @@ On “Generate Code” we have 3 sections now: Stager, Proxy, Encoder.
 Let compromise the machine that we are going to use as exit node.
 In this example, I will use powershell-command.
 
-<img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
+<img src="http://i.imgur.com/C7OUWKj.png" w-idth="760">
 
 I run the encoded command manually, but of course you can deliver this using any method.
 
-<img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
+<img src="http://i.imgur.com/L6OOL2r.png" w-idth="760">
 
 Ok, we have an agent connected to FruityC2. This machine is going to be the only node connected directly with the external C2 server. 
 
-<img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
+<img src="http://i.imgur.com/DWQrT69.png" w-idth="760">
 
 To route other machines through the exit node, we need to deploy FruityC2 Proxy. We can generate the code on section Proxy (Generate Code).
 It is required to specify the port and the type. In this example I’m using port 8080.
 
-<img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
+<img src="http://i.imgur.com/nQUq4Lb.png" w-idth="760">
 
 It is important to mention that to deploy the Proxy we need to be Admins or we need to allow the port that we want to use with netsh first.
 To deploy the Proxy, I’m using shell_job command from the current agent, using the encoded command from the previous step. 
