@@ -28,7 +28,7 @@ To deploy the Proxy, I’m using shell_job command from the current agent, using
 Note: In this example the Proxy is executed in the same machine being used as an exit node, but this is not required, you can deploy the Proxy on any machine. 
 
 Command example:
-shell_job cmd /C powershell -e JABkAG…
+`shell_job cmd /C powershell -e JABkAG…`
 
 <img src="http://i.imgur.com/pJbbbuu.png" w-idth="760">
 
