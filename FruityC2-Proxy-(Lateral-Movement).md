@@ -13,6 +13,9 @@ Commands:
 `push_agent`: Push agent-code into proxy (param: proxy port)
 <br><br>
 
+At the moment, all paths are fixed but in future releases, the paths could be changed using a profile same as with agents.
+
+
 On “Generate Code” we have 3 sections now: **Stager**, **Proxy**, **Encoder**. 
 Let compromise the machine that we are going to use as exit node.
 In this example, I will use powershell-command.
