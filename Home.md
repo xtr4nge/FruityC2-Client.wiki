@@ -5,7 +5,7 @@ This is a web client to interact with the FruityC2 API. The client is a single p
 <img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
 <br><br>
 
-##Main Menu
+## Main Menu
 <img src="http://i.imgur.com/yOXVMs6.png" width="300">
 
 The main menu is divided in 5 sections:
@@ -22,13 +22,13 @@ The main menu is divided in 5 sections:
 **Logout**: Closes the current session (not fully implemented).
 <br><br>
 
-##Alerts
+## Alerts
 <img src="http://i.imgur.com/CapvRB2.png" width="180">
 
 These options shows the alerts for the number of targets/agents, chat messages and web logs.
 <br><br>
 
-##Targets/Agents
+## Targets/Agents
 <img src="http://i.imgur.com/FaBsVDq.png" width="700">
 
 **OS**: Operation System type and version.
@@ -44,7 +44,7 @@ These options shows the alerts for the number of targets/agents, chat messages a
 **Last**: Seconds/Minutes passed after the last beacon was received from the target/agent.
 <br><br>
 
-##Interact
+## Interact
 From this section you can interact with the target/agent selected. There are different commands that can be executed and these can be listed clicking on the “question mark” icon. After executing a command, the results will be displayed on the log window (below the command input). 
 For the moment, it is only possible to execute commands on the selected target/agent. After switching the target/agent the log of it will be loaded on the log window.
 <br>
@@ -52,7 +52,7 @@ For the moment, it is only possible to execute commands on the selected target/a
 <img src="http://i.imgur.com/OxFswd1.png" w-idth="700">
 <br><br>
 
-##Listener
+## Listener
 From this section you can create, remove and modify listeners that will be used by the agents. To create a new listener click on the + icon on “+ Listeners”.
 <br>
 
@@ -70,7 +70,7 @@ From this section you can create, remove and modify listeners that will be used 
 **Host**: IP being used by the listener
 <br><br>
 
-##Payload
+## Payload
 <img src="http://i.imgur.com/XwZhRyP.png" w-idth="700">
 <br>
 
@@ -78,7 +78,7 @@ From this section you can create, remove and modify listeners that will be used 
 **Payloads (File)**: These are physical files that can be uploaded using the + icon from “+ Payloads (File)”
 <br><br>
 
-##Delivery
+## Delivery
 From this section you can create, remove and modify the paths to deliver payloads (code or files). To create a new web delivery path, click on the + icon on “+ Web Delivery”. The Payloads (Code) can be delivered as Download or as Text choosing from String/Download on Type.
 <br>
 
@@ -96,74 +96,74 @@ From this section you can create, remove and modify the paths to deliver payload
 **Payload ID**: This is the ID of the payload that will be delivered.
 <br><br>
 
-##Config
+## Config
 This section will be implemented soon.
 <br><br>
 
-##Commands
+## Commands
 These are some of the commands that can be executed to interact with the targets/agents. More commands will be implemented soon. You can access this list clicking on the “question mark (?)” icon on the commands menu.
 <br>
 
 <img src="http://i.imgur.com/U8V9YyK.png" width="500">
 <br><br>
 
-##Modules
+## Modules
 Apart from the standard commands that can be executed to interact with the targets/agents, it is possible to load modules. The list of modules can be extended adding the scripts into the “modules” folder in FruityC2. It is possible to use the scripts (modules) from Empire, PowerSploit, PowerShell-AD-Recon, Nishang, etc. You can access this list clicking the “Site Map” icon on the commands menu.
 <br>
 
 <img src="http://i.imgur.com/PsrHNM7.png" width="500">
 <br><br>
 
-##Demo Commands
+## Demo Commands
 There is a small list of demo commands that can be used to test FruityC2 and the client. This list can be accessed clicking on the “Play” icon on the commands menu. To execute the command, you just need to click on the command from the list.
 <br>
 
 <img src="http://i.imgur.com/rLOpheb.png" width="500">
 <br><br>
 
-##Credentials
+## Credentials
 The captured credentials can be displayed from the “Data Section” on the main menu (Credentials). To obtain credentials/hashes from the target/agent, it is required to get elevated privileges first. Then you can use the commands “hashdump” and/or “mimikatz”.
 <br><br>
 
-##Downloads
+## Downloads
 The downloaded files (from target/agent) can be displayed from the “Data Section” on the main menu (Downloads).
 <br><br>
 
-##Keylogger
+## Keylogger
 This functionality will be implemented soon.
 <br><br>
 
-##Screenshots
+## Screenshots
 The screenshots taken from the target/agent system can be displayed from the “Data Section” on the main menu (Screenshots).
 <br><br>
 
-##Web Alerts
+## Web Alerts
 The web alerts informs the events occurring on the listeners, allowed or denied sources, interaction with default pages, unauthorized access attempts and more. This information is very useful to identify if we are having problems with the targets/agents or to identify if the blue-team is trying to obtain some information. For all requests that are not allowed, the response from the server will be “Page Not Found” (404), of course the default error page can be changed.
 <br>
 
 <img src="http://i.imgur.com/CBoFoBb.png" width="500">
 <br><br>
 
-##Team Chat
+## Team Chat
 There is an inbuilt chat that can be accessed clicking the chat icon from the alerts section. The conversation on the chat is shared between all team members.
 <br>
 
 <img src="http://i.imgur.com/QbtkZA0.png" width="500">
 <br><br>
 
-##Code Generator
+## Code Generator
 The code generator returns the Stager in different formats. For the moment, we can get powershell, powershell-command, HTA, VBA and SCT. 
 <br>
 
 <img src="http://i.imgur.com/somIIve.png" width="500">
 <br><br>
 
-##Connection and Login
+## Connection and Login
 <br>
 <img src="http://i.imgur.com/WVXn9cM.png" width="500">
 <br><br>
  
-##Profiles
+## Profiles
 The profiles are used to redefine indicators and values between the target/agent and the server. The profiles on FruityC2 are based on the Malleable C2 profiles (https://github.com/rsmudge/Malleable-C2-Profiles) from Cobalt Strike.  The profiles for FruityC2 are in JSON format, but the structure is the same as for Cobalt Strike so will be easier to convert one to another.
 Profiles are not fully implemented yet. The values being used at the moment are sleeptime, jitter, useragent, uri and server headers.
 <br>
