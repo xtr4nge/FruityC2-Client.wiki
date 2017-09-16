@@ -1,4 +1,6 @@
 ## FruityC2 Client
+[Home](https://github.com/xtr4nge/FruityC2-Client/wiki)
+<br>
 [Main](https://github.com/xtr4nge/FruityC2-Client/wiki/Main)
 <br>
 [Sections](https://github.com/xtr4nge/FruityC2-Client/wiki/Sections)
