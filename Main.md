@@ -5,7 +5,7 @@ This is a web client to interact with the FruityC2 API. The client is a single p
 <img src="http://i.imgur.com/eSYUw8X.png" w-idth="760">
 <br><br>
 
-##Main Menu
+## Main Menu
 <img src="http://i.imgur.com/yOXVMs6.png" width="300">
 
 The main menu is divided in 5 sections:
