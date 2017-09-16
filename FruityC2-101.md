@@ -32,7 +32,7 @@ Click on the Listener tab to setup the listeners.
 <img src="http://i.imgur.com/1Nc9X64.png" w-idth="700">
 <br><br> 
 
-To create a listener you just need to click “+” on “+ Listeners”. Add a Name, Host (this needs to be FruityC2 IP) and Port. In the current version, SSL is not yet implemented.
+To create a listener you just need to click “+” on “+ Listeners”. Add a Name, Host (this needs to be FruityC2 IP) and Port.
 <br>
 
 <img src="http://i.imgur.com/aLRDTHH.png" w-idth="700">
