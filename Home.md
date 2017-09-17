@@ -65,7 +65,7 @@ From this section you can create, remove and modify listeners that will be used 
 <br>
 **Name**: Listener name
 <br>
-**SSL**: Shows if SSL is set for this listener (will be implemented soon) 
+**SSL**: Shows if SSL is set for this listener
 <br>
 **Host**: IP being used by the listener
 <br><br>
@@ -75,6 +75,7 @@ From this section you can create, remove and modify listeners that will be used 
 <br>
 
 **Payloads (Code)**: These are not physical files. The code for this block can be created using the Code Generator from the main menu (gears icon). To create a new item use the + icon from “+ Payloads (Code)”
+<br>
 **Payloads (File)**: These are physical files that can be uploaded using the + icon from “+ Payloads (File)”
 <br><br>
 
