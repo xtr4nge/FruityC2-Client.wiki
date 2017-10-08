@@ -9,6 +9,7 @@ But of course, these steps will apply for any PowerShell script or module. You j
 
 <br>
 Adding the module/script is very simple, just put the file inside <FruityC2>/modules folder.
+
 `root@FruityC2:/root/FruityC2/modules# wget https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Exfiltration/Get-Keystrokes.ps1`
 
 Then we can access the available modules, and we will see that the file is there for being used. Remember that first we need to click on a target.
