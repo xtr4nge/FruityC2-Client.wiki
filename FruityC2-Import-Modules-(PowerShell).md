@@ -8,7 +8,8 @@ But of course, these steps will apply for any PowerShell script or module. You j
 **Note**: For now, this can only be used with PowerShell agents, and it will not work with the Python and .NET agents.
 
 <br>
-Adding the module/script is very simple, just put the file inside [FruityC2]/modules folder. (be sure that you downloaded the raw file)
+Adding the module/script is very simple, just put the file inside [FruityC2]/modules folder. 
+(be sure that you downloaded the raw file)
 
 `root@FruityC2:/root/FruityC2/modules# wget https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Exfiltration/Get-Keystrokes.ps1`
 
