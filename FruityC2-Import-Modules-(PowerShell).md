@@ -33,6 +33,7 @@ Simple test, open notepad (or whatever you want) on the target and write somethi
 
 <img src="https://imgur.com/2K00P7r.png" w-idth="760">
 
+<br><br>
 To get the file containing the keystrokes, go to the folder where the file is located and write the command “download” followed by the name of the file.
 
 `cd c:\Temp`
