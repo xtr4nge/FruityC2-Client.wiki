@@ -16,7 +16,7 @@ Then we can access the available modules, and we will see that the file is there
 
 <img src="https://imgur.com/KSFBPDK.png" w-idth="760">
 
-<br>
+<br><br>
 To use the module, click on the left icon (not on the name, as clicking on the name execs the script instead of importing it). You can see a message saying “Import Completed”.
 
 <img src="https://imgur.com/ULNaJ0x.png" w-idth="760">
