@@ -1,6 +1,6 @@
 On this tutorial I will show you how you can import and use external PowerShell modules. Before to use a module/script this needs to be added to FruityC2 modules folder. 
 
-For this example, I will use Get_Keystrokes.ps1 from PowerSploit repo.
+For this example, I will use **Get_Keystrokes.ps1** from PowerSploit repo.
 https://raw.githubusercontent.com/PowerShellMafia/PowerSploit/master/Exfiltration/Get-Keystrokes.ps1
 
 But of course, these steps will apply for any PowerShell script or module. You just need import the module in the context of the targeted machine, read the documentation of the module/script, and use it in the same way than a normal shell.
