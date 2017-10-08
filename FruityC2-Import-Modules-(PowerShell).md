@@ -21,14 +21,14 @@ To use the module, click on the left icon (not on the name, as clicking on the n
 
 <img src="https://imgur.com/ULNaJ0x.png" w-idth="760">
 
-<br>
+<br><br>
 After importing the module, we can use any functions included in the module as these will be in the context of the selected target. To use these functions we just need to start with the command “powershell” followed by the function and parameter that we want to use. I will write the captured keys in c:\Temp\key.txt (on the targeted machine) but of course you can use any location.
 
 Powershell Get-Keystrokes –LogPath c:\Temp\key.txt
 
 <img src="https://imgur.com/QcL4jXT.png" w-idth="760">
 
-<br>
+<br><br>
 Simple test, open notepad (or whatever you want) on the target and write something there.
 
 <img src="https://imgur.com/GJsV2I3.png" w-idth="760">
@@ -40,7 +40,7 @@ To get the file containing the keystrokes, go to the folder where the file is lo
 
 <img src="https://imgur.com/KMOMV5W.png" w-idth="760">
 
-<br>
+<br><br>
 After obtaining the file from the compromised machine, we can access it from the Downloads icon, or we can go to the folder: <FruityC2>/data/downloads/
 
 <img src="https://imgur.com/GJsV2I3.png" w-idth="760">
